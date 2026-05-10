@@ -13,7 +13,7 @@
 
 **The video player that actually works.**  
 Zero buffering. Zero lag. Zero freezes. Built for the real web.
-
+-#  (not guarenteed all marketing / advertiseing for main readme)
 [![Version](https://img.shields.io/badge/version-2.0.0-ff3b57?style=flat-square)](https://github.com/yourname/wplayer/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 [![Size](https://img.shields.io/badge/size-~18kb-brightgreen?style=flat-square)](wplayer.js)
